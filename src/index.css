@@ -1,7 +1,6 @@
 
 .container-wide {
-  width: 95%;
-  max-width: 1700px;
+  width: min(92%, 1400px);
   margin: 0 auto;
 }
 
@@ -11,9 +10,10 @@ html {
 
 
 h1, .display-3, .display-5 {
-  font-size: clamp(2rem, 3.5vw, 2.8rem) !important;
+  font-size: clamp(1.75rem, 5vw, 2.75rem) !important;
   line-height: 1.25;
   letter-spacing: -0.02em;
+  word-wrap: break-word;
 }
 
 h2, .display-6 {
@@ -159,13 +159,6 @@ body.bg-light-theme .text-react-cyan { color: #0284c7 !important; }
   50% { opacity: 0.9; transform: translate(-50%, -50%) scale(1.1); }
 }
 
-/* 2. Floating Avatar Up/Down Smooth Motion */
-.animated-float-avatar {
-  animation: floatAvatar 5s infinite ease-in-out;
-  position: relative;
-  z-index: 1;
-}
-
 @keyframes floatAvatar {
   0%, 100% { transform: translateY(0px); }
   50% { transform: translateY(-14px); }
@@ -252,4 +245,45 @@ body.bg-light-theme .text-react-cyan { color: #0284c7 !important; }
   background: rgba(20, 158, 202, 0.08);
   backdrop-filter: blur(4px);
   box-shadow: 0 0 15px rgba(20, 158, 202, 0.3);
+}
+
+.mobile-nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mobile-nav-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #99a1b3;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+body.bg-light-theme .mobile-nav-toggle span {
+  background-color: #0f172a;
+}
+
+@media (max-width: 768px) {
+  .mobile-nav-toggle {
+    display: flex;
+  }
+
+  .nav-menu-wrapper {
+    display: none !important;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+  }
+
+  .nav-menu-wrapper.open {
+    display: flex !important;
+  }
 }
