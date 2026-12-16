@@ -43,7 +43,7 @@ function Footer() {
                 </div>
 
                 <div className="text-theme-muted small fst-italic">
-                    "[ ] == ![ ] evaluates to true."
+                    "Well, [ ] == ![ ] evaluates to true 😂😂"
                 </div>
 
                 <div className="text-theme-muted small">

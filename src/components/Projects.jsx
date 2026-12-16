@@ -1,5 +1,5 @@
 import React from 'react';
-import { profileData } from '../data/profileData';
+import { profileData } from '../data/ProfileData';
 
 function Projects() {
   return (
@@ -10,7 +10,7 @@ function Projects() {
         </div>
 
         <div id="projectCarousel" className="carousel slide carousel-fade react-card overflow-hidden shadow-lg" data-bs-ride="carousel" data-bs-interval="3500">
-          <div className="carousel-inner">
+          <div className="carousel-inner p-4">
             {profileData.projects.map((project, idx) => (
               <div className={`carousel-item ${idx === 0 ? 'active' : ''}`} key={idx}>
                 <div className="row g-0 align-items-center" style={{ minHeight: '400px' }}>

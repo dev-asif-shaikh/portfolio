@@ -97,7 +97,7 @@ function Contact() {
                 </a>
 
                 <a 
-                  href="https://instagram.com/flow.asif/" 
+                  href="https://instagram.com/asif.halt/" 
                   target="_blank" 
                   rel="noreferrer" 
                   className="p-3 rounded border border-secondary border-opacity-25 d-flex align-items-center justify-content-between text-decoration-none text-theme-title hover-cyan-card"
