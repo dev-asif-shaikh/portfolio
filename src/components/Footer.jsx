@@ -33,7 +33,6 @@ function Footer() {
         >
             <div className="container-wide d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 text-center text-md-start">
 
-                {/* Left: Location & Live Time */}
                 <div className="d-flex flex-column flex-sm-row align-items-center gap-2">
                     <span className="fw-semibold text-theme-title small">Pune, Maharashtra</span>
                     <span className="text-theme-muted small d-none d-sm-inline">•</span>

@@ -16,7 +16,7 @@ export const profileData = {
       description:
         "Built with React and free qr-code generator library",
       image:
-        "public/qr-master.png",
+        "./qr-master.png",
       liveLink: "https://dev-asif-shaikh.github.io/qrmaster/",
     }
   ],
